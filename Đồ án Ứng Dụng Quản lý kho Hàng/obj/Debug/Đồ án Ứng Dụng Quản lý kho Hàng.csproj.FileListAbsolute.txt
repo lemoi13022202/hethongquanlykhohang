@@ -1,0 +1,36 @@
+D:\Ứng Dụng Quản lý kho Hàng\Đồ án Ứng Dụng Quản lý kho Hàng\bin\Debug\Đồ án Ứng Dụng Quản lý kho Hàng.exe
+D:\Ứng Dụng Quản lý kho Hàng\Đồ án Ứng Dụng Quản lý kho Hàng\bin\Debug\Đồ án Ứng Dụng Quản lý kho Hàng.pdb
+D:\Ứng Dụng Quản lý kho Hàng\Đồ án Ứng Dụng Quản lý kho Hàng\obj\Debug\Đồ án Ứng Dụng Quản lý kho Hàng.csproj.AssemblyReference.cache
+D:\Ứng Dụng Quản lý kho Hàng\Đồ án Ứng Dụng Quản lý kho Hàng\obj\Debug\Đồ_án_Ứng_Dụng_Quản_lý_kho_Hàng.Form1.resources
+D:\Ứng Dụng Quản lý kho Hàng\Đồ án Ứng Dụng Quản lý kho Hàng\obj\Debug\Đồ_án_Ứng_Dụng_Quản_lý_kho_Hàng.Properties.Resources.resources
+D:\Ứng Dụng Quản lý kho Hàng\Đồ án Ứng Dụng Quản lý kho Hàng\obj\Debug\Đồ án Ứng Dụng Quản lý kho Hàng.csproj.GenerateResource.cache
+D:\Ứng Dụng Quản lý kho Hàng\Đồ án Ứng Dụng Quản lý kho Hàng\obj\Debug\Đồ án Ứng Dụng Quản lý kho Hàng.csproj.CoreCompileInputs.cache
+D:\Ứng Dụng Quản lý kho Hàng\Đồ án Ứng Dụng Quản lý kho Hàng\obj\Debug\Đồ án Ứng Dụng Quản lý kho Hàng.exe
+D:\Ứng Dụng Quản lý kho Hàng\Đồ án Ứng Dụng Quản lý kho Hàng\obj\Debug\Đồ án Ứng Dụng Quản lý kho Hàng.pdb
+D:\Ứng Dụng Quản lý kho Hàng\Đồ án Ứng Dụng Quản lý kho Hàng\obj\Debug\Đồ_án_Ứng_Dụng_Quản_lý_kho_Hàng.fromTaikhoan.resources
+D:\Ứng Dụng Quản lý kho Hàng\Đồ án Ứng Dụng Quản lý kho Hàng\obj\Debug\Đồ_án_Ứng_Dụng_Quản_lý_kho_Hàng.Capnhatthongtinhang.resources
+D:\Ứng Dụng Quản lý kho Hàng\Đồ án Ứng Dụng Quản lý kho Hàng\obj\Debug\Đồ_án_Ứng_Dụng_Quản_lý_kho_Hàng.Capnhatkhohang.resources
+D:\Ứng Dụng Quản lý kho Hàng\Đồ án Ứng Dụng Quản lý kho Hàng\obj\Debug\Đồ_án_Ứng_Dụng_Quản_lý_kho_Hàng.Thongbaohangnhapkho.resources
+D:\Ứng Dụng Quản lý kho Hàng\Đồ án Ứng Dụng Quản lý kho Hàng\obj\Debug\Đồ_án_Ứng_Dụng_Quản_lý_kho_Hàng.Thongbaohangxuatkho.resources
+D:\Ứng Dụng Quản lý kho Hàng\Đồ án Ứng Dụng Quản lý kho Hàng\obj\Debug\Đồ_án_Ứng_Dụng_Quản_lý_kho_Hàng.Hangnhapkho.resources
+D:\Ứng Dụng Quản lý kho Hàng\Đồ án Ứng Dụng Quản lý kho Hàng\obj\Debug\Đồ_án_Ứng_Dụng_Quản_lý_kho_Hàng.Hangtonkho.resources
+D:\Ứng Dụng Quản lý kho Hàng\Đồ án Ứng Dụng Quản lý kho Hàng\obj\Debug\Đồ_án_Ứng_Dụng_Quản_lý_kho_Hàng.Hangxuatkho.resources
+D:\Ứng Dụng Quản lý kho Hàng\Đồ án Ứng Dụng Quản lý kho Hàng\obj\Debug\Đồ_án_Ứng_Dụng_Quản_lý_kho_Hàng.Timhangnhapkho.resources
+D:\Ứng Dụng Quản lý kho Hàng\Đồ án Ứng Dụng Quản lý kho Hàng\obj\Debug\Đồ_án_Ứng_Dụng_Quản_lý_kho_Hàng.Timhangxuatkho.resources
+D:\Ứng Dụng Quản lý kho Hàng\Đồ án Ứng Dụng Quản lý kho Hàng\obj\Debug\Đồ_án_Ứng_Dụng_Quản_lý_kho_Hàng.ThanhToan.resources
+D:\Ứng Dụng Quản lý kho Hàng\Đồ án Ứng Dụng Quản lý kho Hàng\bin\Debug\Đồ án Ứng Dụng Quản lý kho Hàng.exe.config
+D:\Ứng Dụng Quản lý kho Hàng\Đồ án Ứng Dụng Quản lý kho Hàng\bin\Debug\BCrypt.Net-Next.StrongName.dll
+D:\Ứng Dụng Quản lý kho Hàng\Đồ án Ứng Dụng Quản lý kho Hàng\bin\Debug\System.Buffers.dll
+D:\Ứng Dụng Quản lý kho Hàng\Đồ án Ứng Dụng Quản lý kho Hàng\bin\Debug\System.Memory.dll
+D:\Ứng Dụng Quản lý kho Hàng\Đồ án Ứng Dụng Quản lý kho Hàng\bin\Debug\System.Numerics.Vectors.dll
+D:\Ứng Dụng Quản lý kho Hàng\Đồ án Ứng Dụng Quản lý kho Hàng\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\Ứng Dụng Quản lý kho Hàng\Đồ án Ứng Dụng Quản lý kho Hàng\bin\Debug\System.Buffers.xml
+D:\Ứng Dụng Quản lý kho Hàng\Đồ án Ứng Dụng Quản lý kho Hàng\bin\Debug\System.Memory.xml
+D:\Ứng Dụng Quản lý kho Hàng\Đồ án Ứng Dụng Quản lý kho Hàng\bin\Debug\System.Numerics.Vectors.xml
+D:\Ứng Dụng Quản lý kho Hàng\Đồ án Ứng Dụng Quản lý kho Hàng\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\Ứng Dụng Quản lý kho Hàng\Đồ án Ứng Dụng Quản lý kho Hàng\obj\Debug\__ _n _n.F7E09F53.Up2Date
+D:\Ứng Dụng Quản lý kho Hàng\Đồ án Ứng Dụng Quản lý kho Hàng\obj\Debug\Đồ_án_Ứng_Dụng_Quản_lý_kho_Hàng.DoiMatKhauTaiKhoan.resources
+D:\Ứng Dụng Quản lý kho Hàng\Đồ án Ứng Dụng Quản lý kho Hàng\obj\Debug\Đồ_án_Ứng_Dụng_Quản_lý_kho_Hàng.QuanLyNgayHoatDong.resources
+D:\Ứng Dụng Quản lý kho Hàng\Đồ án Ứng Dụng Quản lý kho Hàng\obj\Debug\Đồ_án_Ứng_Dụng_Quản_lý_kho_Hàng.QuanLyNhanVien.resources
+D:\Ứng Dụng Quản lý kho Hàng\Đồ án Ứng Dụng Quản lý kho Hàng\obj\Debug\Đồ_án_Ứng_Dụng_Quản_lý_kho_Hàng.QuanLyXuatHoaDon.resources
+D:\Ứng Dụng Quản lý kho Hàng\Đồ án Ứng Dụng Quản lý kho Hàng\obj\Debug\Đồ_án_Ứng_Dụng_Quản_lý_kho_Hàng.QuanLyKhachHang.resources

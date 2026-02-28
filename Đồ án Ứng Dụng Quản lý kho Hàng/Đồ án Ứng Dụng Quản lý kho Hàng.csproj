@@ -1,0 +1,304 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{34C52569-6554-435E-80CB-4DFE45285D71}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Đồ_án_Ứng_Dụng_Quản_lý_kho_Hàng</RootNamespace>
+    <AssemblyName>Đồ án Ứng Dụng Quản lý kho Hàng</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="BCrypt.Net-Next.StrongName, Version=4.0.3.0, Culture=neutral, PublicKeyToken=1e11be04b6288443, processorArchitecture=MSIL">
+      <HintPath>..\packages\BCrypt.Net-Next.StrongName.4.0.3\lib\net472\BCrypt.Net-Next.StrongName.dll</HintPath>
+    </Reference>
+    <Reference Include="System">
+      <HintPath>C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Buffers, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Buffers.4.5.1\lib\net461\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Memory, Version=4.0.1.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Memory.4.5.4\lib\net461\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors, Version=4.1.4.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Numerics.Vectors.4.5.0\lib\net46\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=4.0.4.1, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.CompilerServices.Unsafe.4.5.3\lib\net461\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Capnhatkhohang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Capnhatkhohang.Designer.cs">
+      <DependentUpon>Capnhatkhohang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Capnhatthongtinhang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Capnhatthongtinhang.Designer.cs">
+      <DependentUpon>Capnhatthongtinhang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DoiMatKhauTaiKhoan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DoiMatKhauTaiKhoan.Designer.cs">
+      <DependentUpon>DoiMatKhauTaiKhoan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="fromTaikhoan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="fromTaikhoan.Designer.cs">
+      <DependentUpon>fromTaikhoan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Hangnhapkho.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Hangnhapkho.Designer.cs">
+      <DependentUpon>Hangnhapkho.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Hangtonkho.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Hangtonkho.Designer.cs">
+      <DependentUpon>Hangtonkho.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Hangxuatkho.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Hangxuatkho.Designer.cs">
+      <DependentUpon>Hangxuatkho.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="QuanLyKhachHang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="QuanLyKhachHang.Designer.cs">
+      <DependentUpon>QuanLyKhachHang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Quanlykhohang240222DataSet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Quanlykhohang240222DataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="QuanLyNgayHoatDong.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="QuanLyNgayHoatDong.Designer.cs">
+      <DependentUpon>QuanLyNgayHoatDong.cs</DependentUpon>
+    </Compile>
+    <Compile Include="QuanLyNhanVien.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="QuanLyNhanVien.Designer.cs">
+      <DependentUpon>QuanLyNhanVien.cs</DependentUpon>
+    </Compile>
+    <Compile Include="QuanLyXuatHoaDon.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="QuanLyXuatHoaDon.Designer.cs">
+      <DependentUpon>QuanLyXuatHoaDon.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ThanhToan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ThanhToan.Designer.cs">
+      <DependentUpon>ThanhToan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Thongbaohangnhapkho.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Thongbaohangnhapkho.Designer.cs">
+      <DependentUpon>Thongbaohangnhapkho.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Thongbaohangxuatkho.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Thongbaohangxuatkho.Designer.cs">
+      <DependentUpon>Thongbaohangxuatkho.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Timhangnhapkho.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Timhangnhapkho.Designer.cs">
+      <DependentUpon>Timhangnhapkho.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Timhangxuatkho.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Timhangxuatkho.Designer.cs">
+      <DependentUpon>Timhangxuatkho.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Capnhatkhohang.resx">
+      <DependentUpon>Capnhatkhohang.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Capnhatthongtinhang.resx">
+      <DependentUpon>Capnhatthongtinhang.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DoiMatKhauTaiKhoan.resx">
+      <DependentUpon>DoiMatKhauTaiKhoan.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="fromTaikhoan.resx">
+      <DependentUpon>fromTaikhoan.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Hangnhapkho.resx">
+      <DependentUpon>Hangnhapkho.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Hangtonkho.resx">
+      <DependentUpon>Hangtonkho.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Hangxuatkho.resx">
+      <DependentUpon>Hangxuatkho.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="QuanLyKhachHang.resx">
+      <DependentUpon>QuanLyKhachHang.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="QuanLyNgayHoatDong.resx">
+      <DependentUpon>QuanLyNgayHoatDong.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="QuanLyNhanVien.resx">
+      <DependentUpon>QuanLyNhanVien.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="QuanLyXuatHoaDon.resx">
+      <DependentUpon>QuanLyXuatHoaDon.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ThanhToan.resx">
+      <DependentUpon>ThanhToan.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Thongbaohangnhapkho.resx">
+      <DependentUpon>Thongbaohangnhapkho.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Thongbaohangxuatkho.resx">
+      <DependentUpon>Thongbaohangxuatkho.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Timhangnhapkho.resx">
+      <DependentUpon>Timhangnhapkho.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Timhangxuatkho.resx">
+      <DependentUpon>Timhangxuatkho.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="app.config" />
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Quanlykhohang240222DataSet.xsc">
+      <DependentUpon>Quanlykhohang240222DataSet.xsd</DependentUpon>
+    </None>
+    <None Include="Quanlykhohang240222DataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Quanlykhohang240222DataSet.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Quanlykhohang240222DataSet.xss">
+      <DependentUpon>Quanlykhohang240222DataSet.xsd</DependentUpon>
+    </None>
+    <None Include="Resources\download.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\images.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icon may tinh.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cập nhật 1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\download %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\images.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\download %282%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\download1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\download %281%29.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\images %282%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\download %283%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\download %282%29.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\download %283%29.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\download %283%291.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

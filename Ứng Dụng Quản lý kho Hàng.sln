@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35806.99
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Đồ án Ứng Dụng Quản lý kho Hàng", "Đồ án Ứng Dụng Quản lý kho Hàng\Đồ án Ứng Dụng Quản lý kho Hàng.csproj", "{34C52569-6554-435E-80CB-4DFE45285D71}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{34C52569-6554-435E-80CB-4DFE45285D71}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{34C52569-6554-435E-80CB-4DFE45285D71}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{34C52569-6554-435E-80CB-4DFE45285D71}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{34C52569-6554-435E-80CB-4DFE45285D71}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E88BCBEA-21CE-4648-A78A-63B2E889ED77}
+	EndGlobalSection
+EndGlobal

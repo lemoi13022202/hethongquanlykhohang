@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u1EE8ng D\u1EE5ng Qu\u1EA3n l\u00FD kho H\u00E0ng\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{34C52569-6554-435E-80CB-4DFE45285D71}|\u0110\u1ED3 \u00E1n \u1EE8ng D\u1EE5ng Qu\u1EA3n l\u00FD kho H\u00E0ng\\\u0110\u1ED3 \u00E1n \u1EE8ng D\u1EE5ng Qu\u1EA3n l\u00FD kho H\u00E0ng.csproj|D:\\\u1EE8ng D\u1EE5ng Qu\u1EA3n l\u00FD kho H\u00E0ng\\\u0111\u1ED3 \u00E1n \u1EE9ng d\u1EE5ng qu\u1EA3n l\u00FD kho h\u00E0ng\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{34C52569-6554-435E-80CB-4DFE45285D71}|\u0110\u1ED3 \u00E1n \u1EE8ng D\u1EE5ng Qu\u1EA3n l\u00FD kho H\u00E0ng\\\u0110\u1ED3 \u00E1n \u1EE8ng D\u1EE5ng Qu\u1EA3n l\u00FD kho H\u00E0ng.csproj|solutionrelative:\u0111\u1ED3 \u00E1n \u1EE9ng d\u1EE5ng qu\u1EA3n l\u00FD kho h\u00E0ng\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C52569-6554-435E-80CB-4DFE45285D71}|\u0110\u1ED3 \u00E1n \u1EE8ng D\u1EE5ng Qu\u1EA3n l\u00FD kho H\u00E0ng\\\u0110\u1ED3 \u00E1n \u1EE8ng D\u1EE5ng Qu\u1EA3n l\u00FD kho H\u00E0ng.csproj|D:\\\u1EE8ng D\u1EE5ng Qu\u1EA3n l\u00FD kho H\u00E0ng\\\u0111\u1ED3 \u00E1n \u1EE9ng d\u1EE5ng qu\u1EA3n l\u00FD kho h\u00E0ng\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34C52569-6554-435E-80CB-4DFE45285D71}|\u0110\u1ED3 \u00E1n \u1EE8ng D\u1EE5ng Qu\u1EA3n l\u00FD kho H\u00E0ng\\\u0110\u1ED3 \u00E1n \u1EE8ng D\u1EE5ng Qu\u1EA3n l\u00FD kho H\u00E0ng.csproj|solutionrelative:\u0111\u1ED3 \u00E1n \u1EE9ng d\u1EE5ng qu\u1EA3n l\u00FD kho h\u00E0ng\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\\u1EE8ng D\u1EE5ng Qu\u1EA3n l\u00FD kho H\u00E0ng\\\u0110\u1ED3 \u00E1n \u1EE8ng D\u1EE5ng Qu\u1EA3n l\u00FD kho H\u00E0ng\\Form1.cs",
+              "RelativeDocumentMoniker": "\u0110\u1ED3 \u00E1n \u1EE8ng D\u1EE5ng Qu\u1EA3n l\u00FD kho H\u00E0ng\\Form1.cs",
+              "ToolTip": "D:\\\u1EE8ng D\u1EE5ng Qu\u1EA3n l\u00FD kho H\u00E0ng\\\u0110\u1ED3 \u00E1n \u1EE8ng D\u1EE5ng Qu\u1EA3n l\u00FD kho H\u00E0ng\\Form1.cs",
+              "RelativeToolTip": "\u0110\u1ED3 \u00E1n \u1EE8ng D\u1EE5ng Qu\u1EA3n l\u00FD kho H\u00E0ng\\Form1.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAwwHcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-23T19:19:14.942Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\\u1EE8ng D\u1EE5ng Qu\u1EA3n l\u00FD kho H\u00E0ng\\\u0110\u1ED3 \u00E1n \u1EE8ng D\u1EE5ng Qu\u1EA3n l\u00FD kho H\u00E0ng\\Form1.cs",
+              "RelativeDocumentMoniker": "\u0110\u1ED3 \u00E1n \u1EE8ng D\u1EE5ng Qu\u1EA3n l\u00FD kho H\u00E0ng\\Form1.cs",
+              "ToolTip": "D:\\\u1EE8ng D\u1EE5ng Qu\u1EA3n l\u00FD kho H\u00E0ng\\\u0110\u1ED3 \u00E1n \u1EE8ng D\u1EE5ng Qu\u1EA3n l\u00FD kho H\u00E0ng\\Form1.cs [Design]",
+              "RelativeToolTip": "\u0110\u1ED3 \u00E1n \u1EE8ng D\u1EE5ng Qu\u1EA3n l\u00FD kho H\u00E0ng\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-23T19:19:11.635Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
